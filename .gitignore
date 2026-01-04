@@ -1,4 +1,4 @@
-# CDK asset staging directory
+# AWS CDK asset staging directory (legacy)
 .cdk.staging
 cdk.out
 
@@ -13,7 +13,7 @@ yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
 
-# Maven
+# Maven - AWS Lambda (legacy)
 lambda/target/
 lambda/pom.xml.tag
 lambda/pom.xml.releaseBackup
@@ -24,6 +24,24 @@ lambda/dependency-reduced-pom.xml
 lambda/buildNumber.properties
 lambda/.mvn/timing.properties
 lambda/.mvn/wrapper/maven-wrapper.jar
+
+# Maven - GCP Cloud Functions
+functions/target/
+functions/pom.xml.tag
+functions/pom.xml.releaseBackup
+functions/pom.xml.versionsBackup
+functions/pom.xml.next
+functions/release.properties
+functions/dependency-reduced-pom.xml
+functions/buildNumber.properties
+functions/.mvn/timing.properties
+functions/.mvn/wrapper/maven-wrapper.jar
+
+# Pulumi
+pulumi/node_modules/
+pulumi/bin/
+pulumi/.pulumi/
+pulumi/Pulumi.*.yaml
 
 # Java
 *.class

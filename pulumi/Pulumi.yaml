@@ -1,0 +1,6 @@
+name: gcp-user-service
+runtime:
+  name: nodejs
+  options:
+    typescript: true
+description: User Management Service on Google Cloud Platform

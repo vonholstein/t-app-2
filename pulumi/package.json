@@ -1,0 +1,29 @@
+{
+  "name": "gcp-user-service",
+  "version": "1.0.0",
+  "description": "GCP User Service Infrastructure with Pulumi",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "deploy": "pulumi up",
+    "destroy": "pulumi destroy"
+  },
+  "keywords": [
+    "gcp",
+    "pulumi",
+    "cloud-functions",
+    "firestore",
+    "firebase-auth"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@pulumi/pulumi": "^3.99.0",
+    "@pulumi/gcp": "^7.7.0"
+  }
+}
